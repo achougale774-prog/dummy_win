@@ -178,3 +178,52 @@
   animation: dash-flow 1.5s linear infinite;
 }
 
+/* Premium micro-interactions & entry animations */
+button:active:not(:disabled), 
+[role="button"]:active:not(:disabled),
+a:active:not(:disabled) {
+  transform: scale(0.97) translateY(0.5px);
+  transition: transform 0.1s ease-out;
+}
+
+@keyframes premium-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: premium-fade-in-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stagger reveals */
+.stagger-1 { animation-delay: 50ms; }
+.stagger-2 { animation-delay: 100ms; }
+.stagger-3 { animation-delay: 150ms; }
+.stagger-4 { animation-delay: 200ms; }
+
+/* Radix collapsible animations */
+@keyframes collapsible-slide-down {
+  from { height: 0; opacity: 0; }
+  to { height: var(--radix-collapsible-content-height); opacity: 1; }
+}
+
+@keyframes collapsible-slide-up {
+  from { height: var(--radix-collapsible-content-height); opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+
+.animate-collapsible-down {
+  animation: collapsible-slide-down 0.25s cubic-bezier(0.87, 0, 0.13, 1) forwards;
+}
+
+.animate-collapsible-up {
+  animation: collapsible-slide-up 0.2s cubic-bezier(0.87, 0, 0.13, 1) forwards;
+}
+
+

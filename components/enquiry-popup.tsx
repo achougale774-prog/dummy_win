@@ -207,11 +207,11 @@ export function EnquiryPopup() {
       <div className="relative w-full max-w-md bg-white dark:bg-zinc-900 rounded-3xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-300">
 
         {/* Top gradient bar */}
-        <div className="h-1.5 w-full bg-gradient-to-r from-[#1E94A4] via-[#22d3ee] to-[#0B7989]" />
+        <div className="h-1.5 w-full bg-gradient-to-r from-[#ea580c] via-[#f97316] to-[#dc2626]" />
 
         {/* Glow blobs */}
-        <div className="absolute -top-10 -right-10 w-28 h-28 bg-[#1E94A4]/15 rounded-full blur-2xl pointer-events-none" />
-        <div className="absolute -bottom-10 -left-10 w-28 h-28 bg-[#22d3ee]/15 rounded-full blur-2xl pointer-events-none" />
+        <div className="absolute -top-10 -right-10 w-28 h-28 bg-[#ea580c]/15 rounded-full blur-2xl pointer-events-none" />
+        <div className="absolute -bottom-10 -left-10 w-28 h-28 bg-[#f97316]/15 rounded-full blur-2xl pointer-events-none" />
 
         {/* Close */}
         <button
@@ -225,7 +225,7 @@ export function EnquiryPopup() {
         <div className="p-7">
           {/* Header */}
           <div className="text-center mb-6">
-            <div className="inline-flex p-2.5 rounded-2xl bg-[#1E94A4]/10 text-[#1E94A4] mb-3">
+            <div className="inline-flex p-2.5 rounded-2xl bg-[#ea580c]/10 text-[#ea580c] mb-3">
               <Sparkles className="w-6 h-6" />
             </div>
             <h2 className="text-xl font-black text-gray-900 dark:text-zinc-100 mb-1">
@@ -242,7 +242,7 @@ export function EnquiryPopup() {
             {/* Name */}
             <div>
               <label className="flex items-center gap-1.5 text-xs font-bold text-gray-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5">
-                <User className="w-3.5 h-3.5 text-[#1E94A4]" />
+                <User className="w-3.5 h-3.5 text-[#ea580c]" />
                 {text.nameLabel} <span className="text-red-500">*</span>
               </label>
               <input
@@ -251,14 +251,14 @@ export function EnquiryPopup() {
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 placeholder={text.namePlaceholder}
-                className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#1E94A4] focus:ring-2 focus:ring-[#1E94A4]/20 rounded-xl outline-none text-sm transition-all"
+                className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#ea580c] focus:ring-2 focus:ring-[#ea580c]/20 rounded-xl outline-none text-sm transition-all"
               />
             </div>
 
             {/* Phone */}
             <div>
               <label className="flex items-center gap-1.5 text-xs font-bold text-gray-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5">
-                <Phone className="w-3.5 h-3.5 text-[#1E94A4]" />
+                <Phone className="w-3.5 h-3.5 text-[#ea580c]" />
                 {text.phoneLabel} <span className="text-red-500">*</span>
               </label>
               <input
@@ -268,21 +268,21 @@ export function EnquiryPopup() {
                 value={formData.phone}
                 onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '') })}
                 placeholder={text.phonePlaceholder}
-                className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#1E94A4] focus:ring-2 focus:ring-[#1E94A4]/20 rounded-xl outline-none text-sm transition-all font-mono tracking-widest"
+                className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#ea580c] focus:ring-2 focus:ring-[#ea580c]/20 rounded-xl outline-none text-sm transition-all font-mono tracking-widest"
               />
             </div>
 
             {/* Product dropdown */}
             <div>
               <label className="flex items-center gap-1.5 text-xs font-bold text-gray-500 dark:text-zinc-400 uppercase tracking-wider mb-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#1E94A4]" />
+                <Sparkles className="w-3.5 h-3.5 text-[#ea580c]" />
                 {text.productLabel}
               </label>
               <div className="relative">
                 <select
                   value={formData.product}
                   onChange={(e) => setFormData({ ...formData, product: e.target.value })}
-                  className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#1E94A4] focus:ring-2 focus:ring-[#1E94A4]/20 rounded-xl outline-none text-sm transition-all appearance-none cursor-pointer pr-10"
+                  className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 focus:border-[#ea580c] focus:ring-2 focus:ring-[#ea580c]/20 rounded-xl outline-none text-sm transition-all appearance-none cursor-pointer pr-10"
                 >
                   {productOptions.map((opt) => (
                     <option key={opt.value} value={opt.value}>
@@ -302,8 +302,8 @@ export function EnquiryPopup() {
             <button
               type="submit"
               disabled={isLoading || !formData.name.trim() || formData.phone.length < 10}
-              className="w-full py-3.5 bg-gradient-to-r from-[#1E94A4] to-[#22d3ee] hover:from-[#0B7989] hover:to-[#1E94A4]
-                text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-[#1E94A4]/30
+              className="w-full py-3.5 bg-gradient-to-r from-[#ea580c] to-[#dc2626] hover:from-[#dc2626] hover:to-[#ea580c]
+                text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-[#ea580c]/30
                 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 mt-2"
             >
               {isLoading ? (

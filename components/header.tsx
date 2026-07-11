@@ -198,7 +198,7 @@ function DropdownItem({ item }: { item: NavItem & { children: NonNullable<NavIte
         <ChevronDown className={`h-3 w-3 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className={`absolute top-full left-0 z-50 mt-1 ${item.wide ? "w-[680px]" : "w-[340px]"} rounded-lg border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 p-3 shadow-xl dark:shadow-none animate-in fade-in slide-in-from-top-2 duration-150`}>
+        <div className={`absolute top-full left-0 z-50 mt-1 ${item.wide ? "w-[680px]" : "w-[340px]"} rounded-lg border border-gray-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 p-3 shadow-xl dark:shadow-none animate-in fade-in zoom-in-95 slide-in-from-top-2 duration-250 cubic-bezier(0.16, 1, 0.3, 1)`}>
           <div className={`grid gap-1 ${item.wide ? "grid-cols-2" : "grid-cols-1"}`}>
             {item.children.map((child) => (
               <Link key={child.href} href={child.href}
@@ -228,10 +228,10 @@ function MobileDropdown({ item, onClose }: { item: NavItem & { children: NonNull
         <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
-        <div className="ml-4 space-y-0.5 border-l-2 border-[#1E94A4]/20 dark:border-[#1E94A4]/40 pl-3 pb-2 mt-1">
+        <div className="ml-4 space-y-0.5 border-l-2 border-[#ea580c]/20 dark:border-[#ea580c]/40 pl-3 pb-2 mt-1">
           {item.children.map((child) => (
             <Link key={child.href} href={child.href}
-              className="block px-3 py-2.5 text-sm font-medium text-gray-600 dark:text-zinc-400 hover:text-[#1E94A4] dark:hover:text-[#22d3ee] hover:bg-[#E8F4F5] dark:hover:bg-[#E8F4F5]/10 rounded-lg transition-colors"
+              className="block px-3 py-2.5 text-sm font-medium text-gray-600 dark:text-zinc-400 hover:text-[#ea580c] dark:hover:text-[#f97316] hover:bg-[#fef2e8] dark:hover:bg-[#fef2e8]/10 rounded-lg transition-colors"
               onClick={onClose}
             >
               {child.title}
@@ -335,7 +335,7 @@ export function Header() {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-white dark:bg-zinc-950 border-t border-gray-100 dark:border-zinc-800 max-h-[80vh] overflow-y-auto">
+          <div className="lg:hidden bg-white dark:bg-zinc-950 border-t border-gray-100 dark:border-zinc-800 max-h-[80vh] overflow-y-auto animate-in fade-in slide-in-from-top-4 duration-300 ease-out">
             <div className="px-3 py-4 space-y-1">
 
               {currentNavItems.map((item) =>

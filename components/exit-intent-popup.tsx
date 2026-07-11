@@ -127,7 +127,7 @@ export function ExitIntentPopup() {
       <div className="relative w-full max-w-md bg-white dark:bg-zinc-900 rounded-3xl shadow-2xl overflow-hidden animate-in zoom-in-95 duration-300">
 
         {/* Top gradient */}
-        <div className="h-1.5 w-full bg-gradient-to-r from-[#1E94A4] via-[#22d3ee] to-[#0B7989]" />
+        <div className="h-1.5 w-full bg-gradient-to-r from-[#ea580c] via-[#f97316] to-[#dc2626]" />
 
         {/* Close */}
         <button onClick={dismiss}
@@ -156,7 +156,7 @@ export function ExitIntentPopup() {
               value={name}
               onChange={e => setName(e.target.value)}
               placeholder={c.namePh}
-              className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 rounded-xl text-sm outline-none focus:border-[#1E94A4] focus:ring-2 focus:ring-[#1E94A4]/20 transition-all"
+              className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 rounded-xl text-sm outline-none focus:border-[#ea580c] focus:ring-2 focus:ring-[#ea580c]/20 transition-all"
             />
             <input
               type="tel"
@@ -165,10 +165,10 @@ export function ExitIntentPopup() {
               value={phone}
               onChange={e => setPhone(e.target.value.replace(/\D/g, ""))}
               placeholder={c.phonePh}
-              className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 rounded-xl text-sm outline-none focus:border-[#1E94A4] focus:ring-2 focus:ring-[#1E94A4]/20 transition-all font-mono tracking-widest"
+              className="w-full px-4 py-3 bg-gray-50 dark:bg-zinc-800 border border-gray-200 dark:border-zinc-700 rounded-xl text-sm outline-none focus:border-[#ea580c] focus:ring-2 focus:ring-[#ea580c]/20 transition-all font-mono tracking-widest"
             />
             <button type="submit" disabled={loading || phone.length < 10}
-              className="w-full py-3.5 bg-gradient-to-r from-[#1E94A4] to-[#22d3ee] hover:from-[#0B7989] hover:to-[#1E94A4] text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-[#1E94A4]/30 disabled:opacity-50 flex items-center justify-center gap-2">
+              className="w-full py-3.5 bg-gradient-to-r from-[#ea580c] to-[#dc2626] hover:from-[#dc2626] hover:to-[#ea580c] text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-[#ea580c]/30 disabled:opacity-50 flex items-center justify-center gap-2">
               {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Phone className="w-4 h-4" />}
               {loading ? (language === "mr" ? "जतन करत आहे..." : "Saving...") : c.btn}
             </button>
