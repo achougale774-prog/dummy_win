@@ -4,41 +4,41 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #f4f7f7; /* Soft light teal background */
+  --background: transparent;
   --foreground: #0f172a;
-  --card: #ffffff;
+  --card: rgba(255, 253, 250, 0.85);
   --card-foreground: #0f172a;
-  --popover: #ffffff;
+  --popover: rgba(255, 253, 250, 0.95);
   --popover-foreground: #0f172a;
-  /* Hi-Tech Dairy Primary: #1E94A4 */
-  --primary: #1E94A4;
+  /* Warm Flame Orange: #ea580c */
+  --primary: #ea580c;
   --primary-foreground: #ffffff;
-  --secondary: #E8F4F5;
-  --secondary-foreground: #0B7989;
+  --secondary: #fef2e8;
+  --secondary-foreground: #ea580c;
   --muted: #f1f5f9;
   --muted-foreground: #64748b;
-  /* Hi-Tech Dairy Accent/Dark: #0B7989 */
-  --accent: #0B7989;
+  /* Volcanic Crimson: #dc2626 */
+  --accent: #dc2626;
   --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
   --border: #e2e8f0;
   --input: #e2e8f0;
-  --ring: #1E94A4;
-  --chart-1: #1E94A4;
-  --chart-2: #0B7989;
-  --chart-3: #22d3ee;
-  --chart-4: #0891b2;
-  --chart-5: #06b6d4;
+  --ring: #ea580c;
+  --chart-1: #ea580c;
+  --chart-2: #dc2626;
+  --chart-3: #f97316;
+  --chart-4: #c2410c;
+  --chart-5: #ea580c;
   --radius: 0.75rem;
-  --sidebar: #ffffff;
+  --sidebar: rgba(255, 253, 250, 0.9);
   --sidebar-foreground: #0f172a;
-  --sidebar-primary: #1E94A4;
+  --sidebar-primary: #ea580c;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #E8F4F5;
-  --sidebar-accent-foreground: #0B7989;
+  --sidebar-accent: #fef2e8;
+  --sidebar-accent-foreground: #ea580c;
   --sidebar-border: #e2e8f0;
-  --sidebar-ring: #1E94A4;
+  --sidebar-ring: #ea580c;
 }
 
 .dark {
@@ -124,6 +124,7 @@
   }
   body {
     @apply bg-background text-foreground;
+    background-color: transparent !important;
   }
 }
 
@@ -158,7 +159,7 @@
 
 /* Gradient Text */
 .text-gradient {
-  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#1E94A4] to-[#22d3ee] dark:from-[#22d3ee] dark:to-[#1E94A4];
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-[#ea580c] to-[#dc2626] dark:from-[#ea580c] dark:to-[#dc2626];
 }
 
 /* Modern Hover Effects */

@@ -17,6 +17,7 @@ import { TawkToChat } from "@/components/tawkto-chat"
 import { HotjarAnalytics } from "@/components/hotjar-analytics"
 import { PushNotificationPrompt, OneSignalLoader } from "@/components/push-notifications"
 import { OrganizationSchema } from "@/components/star-rating-schema"
+import { CyberBackground } from "@/components/cyber-background"
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -109,6 +110,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning className={`${dmSans.variable} ${sourceSans.variable}`}>
       <body className="font-sans">
+        <CyberBackground />
         <GoogleAnalytics />
         <HotjarAnalytics />
         <OneSignalLoader />
